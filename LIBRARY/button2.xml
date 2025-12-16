@@ -25,12 +25,12 @@
                     </StrokeStyle>
                   </strokes>
                   <edges>
-                    <Edge fillStyle0="1" fillStyle1="2" strokeStyle="1" edges="!2358 -659[2360 #FFFD7F.E3 2360 -619!2360 -619|2360 661!2360 661[2360 861 2160 861!2160 861|-2380 861"/>
-                    <Edge fillStyle1="2" strokeStyle="1" edges="!-2380 861|-2480 861!-2480 861[-2680 861 -2680 661!-2680 661|-2680 -619!-2680 -619[-2680 -819 -2480 -819!-2480 -819|2160 -819!2160 -819[#922.E3 -819 2358 -659"/>
                     <Edge fillStyle1="1" strokeStyle="1" edges="!2358 -659|2360 -659!2360 -659[2560 -659 2560 -459!2560 -459|2560 980!2560 980[2560 1180 2360 1180!2360 1180|-2180 1180!-2180 1180[-2380 1180 -2380 980!-2380 980|-2380 861"/>
+                    <Edge fillStyle1="2" strokeStyle="1" edges="!-2380 861|-2480 861!-2480 861[-2680 861 -2680 661!-2680 661|-2680 -619!-2680 -619[-2680 -819 -2480 -819!-2480 -819|2160 -819!2160 -819[#922.E3 -819 2358 -659"/>
+                    <Edge fillStyle0="1" fillStyle1="2" strokeStyle="1" edges="!2358 -659[2360 #FFFD7F.E3 2360 -619!2360 -619|2360 661!2360 661[2360 861 2160 861!2160 861|-2380 861"/>
                   </edges>
                 </DOMShape>
-                <DOMStaticText width="202" height="37.15">
+                <DOMStaticText width="202" height="33.5">
                   <matrix>
                     <Matrix tx="-108" ty="-20.7"/>
                   </matrix>
@@ -38,7 +38,7 @@
                     <DOMTextRun>
                       <characters>vocabulary</characters>
                       <textAttrs>
-                        <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="37.15" size="30" bitmapSize="600" face="ShowcardGothic-Reg" fillColor="#FFFFFF"/>
+                        <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="33.5" size="30" bitmapSize="600" face="ShowcardGothic-Reg" fillColor="#FFFFFF"/>
                       </textAttrs>
                     </DOMTextRun>
                   </textRuns>

@@ -1,0 +1,110 @@
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="listening/btnsuara" itemID="69413c9f-000001be" linkageExportForAS="true" linkageClassName="btnsuara" symbolType="button" lastModified="1765891086">
+  <timeline>
+    <DOMTimeline name="btnsuara" currentFrame="2">
+      <layers>
+        <DOMLayer name="suara" color="#9933CC" current="true" isSelected="true" autoNamed="false">
+          <frames>
+            <DOMFrame index="0" duration="2" keyMode="9728">
+              <elements/>
+            </DOMFrame>
+            <DOMFrame index="2" keyMode="9728" soundName="listening/Booking_a_table.mp3">
+              <SoundEnvelope>
+                <SoundEnvelopePoint level0="32768" level1="32768"/>
+              </SoundEnvelope>
+              <elements/>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+        <DOMLayer name="Layer_1" color="#00FFFF">
+          <frames>
+            <DOMFrame index="0" duration="2" keyMode="9728">
+              <elements>
+                <DOMShape>
+                  <fills>
+                    <FillStyle index="1">
+                      <SolidColor color="#CCCCCC"/>
+                    </FillStyle>
+                    <FillStyle index="2">
+                      <SolidColor color="#CC00FF"/>
+                    </FillStyle>
+                  </fills>
+                  <strokes>
+                    <StrokeStyle index="1">
+                      <SolidStroke scaleMode="normal">
+                        <fill>
+                          <SolidColor color="#666666"/>
+                        </fill>
+                      </SolidStroke>
+                    </StrokeStyle>
+                  </strokes>
+                  <edges>
+                    <Edge fillStyle1="2" strokeStyle="1" edges="!-3180 1760|-3520 1760!-3520 1760[-3720 1760 -3720 1560!-3720 1560|-3720 -199!-3720 -199[-3720 -399 -3520 -399!-3520 -399|1920 -399!1920 -399[2120 -399 2120 -199!2120 -199|2120 41"/>
+                    <Edge fillStyle1="1" strokeStyle="1" edges="!2120 41|2500 41!2500 41[2700 41 2700 241!2700 241|2700 2080!2700 2080[2700 2280 2500 2280!2500 2280|-2980 2280!-2980 2280[-3180 2280 -3180 2080!-3180 2080|-3180 1760"/>
+                    <Edge fillStyle0="1" fillStyle1="2" strokeStyle="1" edges="!2120 41|2120 1560!2120 1560[2120 1760 1920 1760!1920 1760|-3180 1760"/>
+                  </edges>
+                </DOMShape>
+                <DOMStaticText width="232" height="55.85">
+                  <matrix>
+                    <Matrix tx="-109" ty="-3.7"/>
+                  </matrix>
+                  <textRuns>
+                    <DOMTextRun>
+                      <characters>play</characters>
+                      <textAttrs>
+                        <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="55.85" size="50" bitmapSize="1000" face="ShowcardGothic-Reg" fillColor="#FFFFFF"/>
+                      </textAttrs>
+                    </DOMTextRun>
+                  </textRuns>
+                </DOMStaticText>
+              </elements>
+            </DOMFrame>
+            <DOMFrame index="2" keyMode="9728">
+              <elements>
+                <DOMShape>
+                  <fills>
+                    <FillStyle index="1">
+                      <SolidColor color="#6666CC"/>
+                    </FillStyle>
+                    <FillStyle index="2">
+                      <SolidColor color="#CCCCCC"/>
+                    </FillStyle>
+                  </fills>
+                  <strokes>
+                    <StrokeStyle index="1">
+                      <SolidStroke scaleMode="normal">
+                        <fill>
+                          <SolidColor color="#666666"/>
+                        </fill>
+                      </SolidStroke>
+                    </StrokeStyle>
+                  </strokes>
+                  <edges>
+                    <Edge fillStyle1="1" strokeStyle="1" edges="!-2913 1678|-3219 1678!-3219 1678[-3399 1678 -3399 1498!-3399 1498|-3399 -85!-3399 -85[-3399 -265 -3219 -265!-3219 -265|1677 -265!1677 -265[1857 -265 1857 -85!1857 -85|1857 131"/>
+                    <Edge fillStyle1="2" strokeStyle="1" edges="!1857 131|2199 131!2199 131[2379 131 2379 311!2379 311|2379 1966!2379 1966[2379 2146 2199 2146!2199 2146|-2733 2146!-2733 2146[-2913 2146 -2913 1966!-2913 1966|-2913 1678"/>
+                    <Edge fillStyle0="2" fillStyle1="1" strokeStyle="1" edges="!1857 131|1857 1498!1857 1498[1857 1678 1677 1678!1677 1678|-2913 1678"/>
+                  </edges>
+                </DOMShape>
+                <DOMStaticText width="232" height="55.85">
+                  <matrix>
+                    <Matrix a="0.899993896484375" d="0.899993896484375" tx="-100.6" ty="1.35"/>
+                  </matrix>
+                  <transformationPoint>
+                    <Point x="115.95" y="30.95"/>
+                  </transformationPoint>
+                  <textRuns>
+                    <DOMTextRun>
+                      <characters>play</characters>
+                      <textAttrs>
+                        <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="55.85" size="50" bitmapSize="1000" face="ShowcardGothic-Reg" fillColor="#FFFFFF"/>
+                      </textAttrs>
+                    </DOMTextRun>
+                  </textRuns>
+                </DOMStaticText>
+              </elements>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+      </layers>
+    </DOMTimeline>
+  </timeline>
+</DOMSymbolItem>

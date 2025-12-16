@@ -1,27 +1,444 @@
-<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" width="736" height="414" frameRate="30" currentTimeline="2" xflVersion="22.02" creatorInfo="Adobe Animate" platform="Windows" versionInfo="Saved by Animate Windows 22.0 build 214" majorVersion="22" buildNumber="214" viewAngle3D="69.7231691566374" vanishingPoint3DX="368" vanishingPoint3DY="207" nextSceneIdentifier="7" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false" filetypeGUID="DD0DDBBF-5BEF-45B2-9F24-A3048D2A676F" fileGUID="C8B9027958A36F4399A95B71AAAADE98">
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" width="736" height="414" frameRate="30" currentTimeline="6" xflVersion="22.02" creatorInfo="Adobe Animate" platform="Windows" versionInfo="Saved by Animate Windows 22.0 build 214" majorVersion="22" buildNumber="214" viewAngle3D="69.7231691566374" vanishingPoint3DX="368" vanishingPoint3DY="207" nextSceneIdentifier="8" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false" filetypeGUID="DD0DDBBF-5BEF-45B2-9F24-A3048D2A676F" fileGUID="C8B9027958A36F4399A95B71AAAADE98">
+     <folders>
+          <DOMFolderItem name="listening" itemID="6941374a-0000014f" isExpanded="true"/>
+     </folders>
      <media>
           <DOMBitmapItem name="background" itemID="6940ae83-000001ae" sourceExternalFilepath="../English II/LIBRARY/background.jpg" sourceLastImported="1765846659" externalFileSize="11055" allowSmoothing="true" quality="50" href="background.jpg" bitmapDataHRef="M 1 1765846150.dat" frameRight="14720" frameBottom="8280" isJPEG="true"/>
+          <DOMBitmapItem name="listening/bglistening2.png" itemID="69413761-00000154" sourceExternalFilepath="../English-II/LIBRARY/listening/bglistening2.png" sourceLastImported="1765881553" externalFileSize="5077222" allowSmoothing="true" originalCompressionType="lossless" quality="50" href="listening/bglistening2.png" bitmapDataHRef="M 5 1765881697.dat" frameRight="55040" frameBottom="30720"/>
+          <DOMSoundItem name="listening/Booking_a_table.mp3" itemID="69414345-000001d9" linkageExportForAS="true" linkageClassName="Booking_a_table" sourceExternalFilepath="../English-II/LIBRARY/listening/Booking_a_table.mp3" sourceLastImported="1765884707" externalFileSize="3061763" href="listening/Booking_a_table.mp3" soundDataHRef="M 6 1765884741.dat" format="44kHz 16bit Stereo" sampleCount="5602176" exportFormat="1" exportBits="7" dataLength="3048930" exportNative="true" cacheFormat="5kHz 8bit Stereo" cachedSampleCount="700272"/>
           <DOMBitmapItem name="gambar 1" itemID="6940b5d6-000001e2" sourceExternalFilepath="../English II/LIBRARY/gambar 1.png" sourceLastImported="1765848534" externalFileSize="156763" allowSmoothing="true" originalCompressionType="lossless" quality="50" href="gambar 1.png" bitmapDataHRef="M 2 1765848528.dat" frameRight="9980" frameBottom="9980"/>
      </media>
      <symbols>
-          <Include href="BtnBack.xml" itemIcon="0" loadImmediate="false" itemID="6940e8a1-00000163" lastModified="1765862287"/>
-          <Include href="BtnNext.xml" itemIcon="0" loadImmediate="false" itemID="6940ebd1-00000175" lastModified="1765862430"/>
-          <Include href="button1.xml" itemIcon="0" itemID="6940ad0e-000001ad" lastModified="1765846893"/>
+          <Include href="BtnBack.xml" itemIcon="0" itemID="6940e8a1-00000163" lastModified="1765890416"/>
+          <Include href="BtnNext.xml" itemIcon="0" itemID="6940ebd1-00000175" lastModified="1765890407"/>
+          <Include href="button1.xml" itemIcon="0" itemID="6940ad0e-000001ad" lastModified="1765883972"/>
           <Include href="button2.xml" itemIcon="0" itemID="6940b0cc-000001be" lastModified="1765847488"/>
           <Include href="button3.xml" itemIcon="0" itemID="6940b222-000001c3" lastModified="1765847637"/>
           <Include href="button4.xml" itemIcon="0" loadImmediate="false" itemID="6940b277-000001ca" lastModified="1765847714"/>
           <Include href="button5.xml" itemIcon="0" loadImmediate="false" itemID="6940b2e7-000001d1" lastModified="1765847833"/>
+          <Include href="listening/btnB.xml" itemIcon="0" itemID="694159ed-000001f1" lastModified="1765890588"/>
+          <Include href="listening/btnN.xml" itemIcon="0" itemID="69415a02-000001f7" lastModified="1765891085"/>
+          <Include href="listening/btnsuara.xml" itemIcon="0" itemID="69413c9f-000001be" lastModified="1765891086"/>
+          <Include href="listening/q1Listening.xml" itemIcon="0" itemID="6941399e-000001a3" lastModified="1765887799"/>
+          <Include href="listening/q2Listening.xml" itemIcon="0" itemID="694139b4-000001a7" lastModified="1765887119"/>
+          <Include href="listening/q3Listening.xml" itemIcon="0" itemID="694139c5-000001ab" lastModified="1765887124"/>
+          <Include href="listening/submit.xml" itemIcon="0" loadImmediate="false" itemID="69415979-000001e4" lastModified="1765884417"/>
           <Include href="q1Grammar.xml" itemIcon="0" loadImmediate="false" itemID="693fc2cf-00000140" lastModified="1765858626"/>
           <Include href="q1GrammarBenar.xml" itemIcon="0" loadImmediate="false" itemID="6940dbfc-00000136" lastModified="1765858300"/>
           <Include href="q2Grammar.xml" itemIcon="0" loadImmediate="false" itemID="693fc2d6-00000145" lastModified="1765856499"/>
           <Include href="q3Grammar.xml" itemIcon="0" loadImmediate="false" itemID="693fc2de-00000149" lastModified="1765856639"/>
           <Include href="q4Grammar.xml" itemIcon="0" loadImmediate="false" itemID="693fc2e5-0000014d" lastModified="1765856692"/>
-          <Include href="submit.xml" itemIcon="0" loadImmediate="false" itemID="693fc2ec-00000151" lastModified="1765862489"/>
+          <Include href="submit.xml" itemIcon="0" loadImmediate="false" itemID="693fc2ec-00000151" lastModified="1765884417"/>
      </symbols>
      <timelines>
+          <DOMTimeline name="Listening" currentFrame="5" layerDepthEnabled="true">
+               <layers>
+                    <DOMLayer name="script" color="#FF800A" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <Actionscript>
+                                        <script><![CDATA[import flash.events.MouseEvent;
+
+// Hentikan pemutaran otomatis di frame 1
+stop();
+
+// ------------------------------------
+// 1. Tombol NEXT (Maju 1 Frame)
+// ------------------------------------
+btnNext.addEventListener(MouseEvent.CLICK, goNext); // Ini tetap di Frame 1 karena btnNext ada di Frame 1
+
+function goNext(e:MouseEvent):void {
+    if (currentFrame < totalFrames) { 
+        nextFrame(); 
+    }
+}
+
+
+// ------------------------------------
+// 2. Tombol BACK (Mundur 1 Frame)
+// Listener HARUS DIHAPUS dari sini, tetapi fungsi tetap ada.
+// ------------------------------------
+// btnBack.addEventListener(MouseEvent.CLICK, goBack); // BARIS INI DIHAPUS DARI FRAME 1
+
+function goBack(e:MouseEvent):void {
+    if (currentFrame > 1) { 
+        prevFrame(); 
+    } else {
+        // Pilihan: kembali ke Scene Home
+        // gotoAndStop("Home", 1); 
+    }
+}]]></script>
+                                   </Actionscript>
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="1" keyMode="9728">
+                                   <Actionscript>
+                                        <script><![CDATA[btnBack.addEventListener(MouseEvent.CLICK, goBack);]]></script>
+                                   </Actionscript>
+                                   <elements/>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="layer_text" color="#FF4FFF" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMStaticText fontRenderingMode="standard" width="473.55" height="27.7" isSelectable="false">
+                                             <matrix>
+                                                  <Matrix tx="127.9" ty="57.2"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>LISTENING : BOOKING A TABLESS</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs alignment="center" aliasText="false" lineHeight="27.7" size="25" bitmapSize="500" face="TimesNewRomanPSMT"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="1" keyMode="9728">
+                                   <elements>
+                                        <DOMStaticText width="572.4" height="33.5">
+                                             <matrix>
+                                                  <Matrix tx="76.4" ty="57.65"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>When is the table booked for?</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="33.5" size="30" bitmapSize="600" face="ShowcardGothic-Reg"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="2" keyMode="9728">
+                                   <elements>
+                                        <DOMStaticText width="553.1" height="69">
+                                             <matrix>
+                                                  <Matrix tx="72.9" ty="39.6"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>When the woman says 'about eight, eight thirty', what does she mean?</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="33.5" size="30" bitmapSize="600" face="ShowcardGothic-Reg"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="3" keyMode="9728">
+                                   <elements>
+                                        <DOMStaticText width="577.2" height="33.5">
+                                             <matrix>
+                                                  <Matrix tx="78.85" ty="54.1"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>What time is the first booking?</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="33.5" size="30" bitmapSize="600" face="ShowcardGothic-Reg"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="4" keyMode="9728">
+                                   <elements>
+                                        <DOMStaticText fontRenderingMode="standard" width="598.15" height="68.5" isSelectable="false">
+                                             <matrix>
+                                                  <Matrix tx="72.9" ty="51.25"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>How do you spell the person's name?&#xD;</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs alignment="justify" aliasText="false" autoKern="false" lineHeight="33.25" size="30" bitmapSize="600" face="TimesNewRomanPSMT"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="5" keyMode="9728">
+                                   <elements>
+                                        <DOMStaticText fontRenderingMode="standard" width="598.15" height="68.5" isSelectable="false">
+                                             <matrix>
+                                                  <Matrix tx="72.9" ty="51.25"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>Where will the table be now?&#xD;</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs alignment="justify" aliasText="false" autoKern="false" lineHeight="33.25" size="30" bitmapSize="600" face="TimesNewRomanPSMT"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="btn" color="#9933CC" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="listening/btnsuara" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.313278198242188" d="0.313278198242188" tx="363.95" ty="218.35"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/btnN" name="btnNext" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.250595092773438" d="0.261428833007812" tx="616.85" ty="348.35"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="0.6" y="0.4"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="1" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="listening/q1Listening" symbolType="button" centerPoint3DX="360.5" centerPoint3DY="167.1">
+                                             <matrix>
+                                                  <Matrix a="0.607070922851562" d="0.613174438476562" tx="360.5" ty="167.1"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="-477.55" y="0.1"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/q2Listening" symbolType="button" centerPoint3DX="360.15" centerPoint3DY="232.4">
+                                             <matrix>
+                                                  <Matrix a="0.604873657226562" d="0.604873657226562" tx="360.15" ty="232.4"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="-478.1" y="0.15"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/q3Listening" symbolType="button" centerPoint3DX="360.25" centerPoint3DY="297.5">
+                                             <matrix>
+                                                  <Matrix a="0.60516357421875" d="0.600082397460938" tx="360.25" ty="297.5"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="-478.15"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/btnN" name="btnNext" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.249221801757812" d="0.253829956054688" tx="615.75" ty="350.1"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point y="0.8"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/btnB" name="btnBack" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.249221801757812" d="0.253829956054688" tx="120.75" ty="350.1"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="2" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="listening/q1Listening" symbolType="button" centerPoint3DX="361.2" centerPoint3DY="164.6">
+                                             <matrix>
+                                                  <Matrix a="0.607070922851562" d="0.613174438476562" tx="361.2" ty="164.6"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="-477.55" y="0.1"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/q2Listening" symbolType="button" centerPoint3DX="360.85" centerPoint3DY="229.9">
+                                             <matrix>
+                                                  <Matrix a="0.604873657226562" d="0.604873657226562" tx="360.85" ty="229.9"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="-478.1" y="0.15"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/q3Listening" symbolType="button" centerPoint3DX="360.95" centerPoint3DY="295">
+                                             <matrix>
+                                                  <Matrix a="0.60516357421875" d="0.600082397460938" tx="360.95" ty="295"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="-478.15"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/btnN" name="btnNext" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.249221801757812" d="0.26129150390625" tx="616.45" ty="349.25"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="0.6"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/btnB" name="btnBack" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.249221801757812" d="0.26129150390625" tx="117.95" ty="349.25"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="1" y="0.2"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="3" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="listening/q1Listening" symbolType="button" centerPoint3DX="360.5" centerPoint3DY="167.1">
+                                             <matrix>
+                                                  <Matrix a="0.607070922851562" d="0.613174438476562" tx="360.5" ty="167.1"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="-477.55" y="0.1"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/q2Listening" symbolType="button" centerPoint3DX="360.15" centerPoint3DY="232.4">
+                                             <matrix>
+                                                  <Matrix a="0.604873657226562" d="0.604873657226562" tx="360.15" ty="232.4"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="-478.1" y="0.15"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/q3Listening" symbolType="button" centerPoint3DX="360.25" centerPoint3DY="297.5">
+                                             <matrix>
+                                                  <Matrix a="0.60516357421875" d="0.600082397460938" tx="360.25" ty="297.5"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="-478.15"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/btnN" name="btnNext" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.249221801757812" d="0.26129150390625" tx="617.15" ty="348.4"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="0.2"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/btnB" name="btnBack" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.249221801757812" d="0.26129150390625" tx="117.25" ty="348.4"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point y="0.75"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="4" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="listening/q1Listening" symbolType="button" centerPoint3DX="360.5" centerPoint3DY="167.1">
+                                             <matrix>
+                                                  <Matrix a="0.607070922851562" d="0.613174438476562" tx="360.5" ty="167.1"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="-477.55" y="0.1"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/q2Listening" symbolType="button" centerPoint3DX="360.15" centerPoint3DY="232.4">
+                                             <matrix>
+                                                  <Matrix a="0.604873657226562" d="0.604873657226562" tx="360.15" ty="232.4"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="-478.1" y="0.15"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/q3Listening" symbolType="button" centerPoint3DX="360.25" centerPoint3DY="297.5">
+                                             <matrix>
+                                                  <Matrix a="0.60516357421875" d="0.600082397460938" tx="360.25" ty="297.5"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="-478.15"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/btnN" name="btnNext" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.249221801757812" d="0.26129150390625" tx="617.15" ty="348.4"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="0.6" y="0.2"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/btnB" name="btnBack" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.249221801757812" d="0.26129150390625" tx="116.55" ty="348.4"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="0.2" y="0.75"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="5" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="listening/q1Listening" symbolType="button" centerPoint3DX="360.5" centerPoint3DY="167.1">
+                                             <matrix>
+                                                  <Matrix a="0.607070922851562" d="0.613174438476562" tx="360.5" ty="167.1"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="-477.55" y="0.1"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/q2Listening" symbolType="button" centerPoint3DX="360.15" centerPoint3DY="232.4">
+                                             <matrix>
+                                                  <Matrix a="0.604873657226562" d="0.604873657226562" tx="360.15" ty="232.4"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="-478.1" y="0.15"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/q3Listening" symbolType="button" centerPoint3DX="360.25" centerPoint3DY="297.5">
+                                             <matrix>
+                                                  <Matrix a="0.60516357421875" d="0.600082397460938" tx="360.25" ty="297.5"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="-478.15"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="listening/btnB" name="btnBack" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.249221801757812" d="0.26129150390625" tx="117.2" ty="349.3"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="1"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="background" color="#00FFFF" locked="true" current="true" isSelected="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="6" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance libraryItemName="listening/bglistening2.png">
+                                             <matrix>
+                                                  <Matrix a="0.267440795898438" d="0.26953125"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+               </layers>
+          </DOMTimeline>
           <DOMTimeline name="home" layerDepthEnabled="true">
                <layers>
-                    <DOMLayer name="action" color="#9933CC" autoNamed="false">
+                    <DOMLayer name="action" color="#9933CC" current="true" isSelected="true" autoNamed="false">
                          <frames>
                               <DOMFrame index="0" keyMode="9728">
                                    <Actionscript>
@@ -45,11 +462,11 @@ function bp1(e:MouseEvent):void {
                               </DOMFrame>
                          </frames>
                     </DOMLayer>
-                    <DOMLayer name="text" color="#9933CC" current="true" isSelected="true" autoNamed="false">
+                    <DOMLayer name="text" color="#9933CC" autoNamed="false">
                          <frames>
                               <DOMFrame index="0" keyMode="9728" rigPropagationMatrix='{"a":36043,"b":0,"c":0,"d":36043,"tx":0,"ty":0}'>
                                    <elements>
-                                        <DOMStaticText width="486" height="55.7">
+                                        <DOMStaticText width="486" height="50.3">
                                              <matrix>
                                                   <Matrix tx="137" ty="117.85"/>
                                              </matrix>
@@ -57,12 +474,12 @@ function bp1(e:MouseEvent):void {
                                                   <DOMTextRun>
                                                        <characters>smart english quiz</characters>
                                                        <textAttrs>
-                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="55.7" size="45" bitmapSize="900" face="ShowcardGothic-Reg" fillColor="#6666CC"/>
+                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="50.3" size="45" bitmapSize="900" face="ShowcardGothic-Reg" fillColor="#6666CC"/>
                                                        </textAttrs>
                                                   </DOMTextRun>
                                              </textRuns>
                                         </DOMStaticText>
-                                        <DOMSymbolInstance libraryItemName="button1" name="btnplay1" selected="true" symbolType="button" centerPoint3DX="369.5" centerPoint3DY="279.85">
+                                        <DOMSymbolInstance libraryItemName="button1" name="btnplay1" symbolType="button" centerPoint3DX="369.5" centerPoint3DY="279.85">
                                              <matrix>
                                                   <Matrix a="0.549972534179688" d="0.549972534179688" tx="383.35" ty="253.9"/>
                                              </matrix>
@@ -79,6 +496,317 @@ function bp1(e:MouseEvent):void {
                               <DOMFrame index="0" keyMode="9728">
                                    <elements>
                                         <DOMBitmapInstance libraryItemName="background"/>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+               </layers>
+          </DOMTimeline>
+          <DOMTimeline name="materi" layerDepthEnabled="true">
+               <layers>
+                    <DOMLayer name="button" color="#FF800A" current="true" isSelected="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728" rigPropagationMatrix='{"a":5993,"b":0,"c":0,"d":5995,"tx":0,"ty":0}'>
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="button2" name="btn2" symbolType="button" centerPoint3DX="216.05" centerPoint3DY="158.55">
+                                             <matrix>
+                                                  <Matrix a="0.549972534179688" d="0.549972534179688" tx="217.55" ty="153.55"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="0.25" y="0.1"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="button3" name="btn3" symbolType="button" centerPoint3DX="217.65" centerPoint3DY="282.95">
+                                             <matrix>
+                                                  <Matrix a="0.549972534179688" d="0.54998779296875" tx="193.9" ty="282.9"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="0.2" y="0.1"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="button4" name="btn4" symbolType="button" centerPoint3DX="494.85" centerPoint3DY="158.55">
+                                             <matrix>
+                                                  <Matrix a="0.549972534179688" d="0.54998779296875" tx="468.9" ty="158.5"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="0.2" y="0.1"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="button5" name="btn4" symbolType="button" centerPoint3DX="491" centerPoint3DY="282.95">
+                                             <matrix>
+                                                  <Matrix a="0.549972534179688" d="0.54998779296875" tx="468.9" ty="282.9"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="0.2" y="0.1"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="layar" color="#9933CC" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMShape>
+                                             <fills>
+                                                  <FillStyle index="1">
+                                                       <SolidColor color="#FFFFFF"/>
+                                                  </FillStyle>
+                                             </fills>
+                                             <strokes>
+                                                  <StrokeStyle index="1">
+                                                       <SolidStroke scaleMode="normal">
+                                                            <fill>
+                                                                 <SolidColor color="#666666"/>
+                                                            </fill>
+                                                       </SolidStroke>
+                                                  </StrokeStyle>
+                                             </strokes>
+                                             <edges>
+                                                  <Edge fillStyle1="1" strokeStyle="1" edges="!760 461|13980 461!13980 461[14180 461 14180 661!14180 661|14180 7680!14180 7680[14180 7880 13980 7880!13980 7880|760 7880!760 7880[560 7880 560 7680!560 7680|560 661!560 661[560 461 760 461"/>
+                                             </edges>
+                                        </DOMShape>
+                                        <DOMStaticText width="508" height="55.85">
+                                             <matrix>
+                                                  <Matrix tx="263" ty="25.05"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>materi</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="55.85" size="50" bitmapSize="1000" face="ShowcardGothic-Reg" fillColor="#6666CC"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="background" color="#00FFFF" locked="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMShape>
+                                             <fills>
+                                                  <FillStyle index="1">
+                                                       <SolidColor color="#FFFFFF"/>
+                                                  </FillStyle>
+                                             </fills>
+                                             <strokes>
+                                                  <StrokeStyle index="1">
+                                                       <SolidStroke scaleMode="normal">
+                                                            <fill>
+                                                                 <SolidColor color="#666666"/>
+                                                            </fill>
+                                                       </SolidStroke>
+                                                  </StrokeStyle>
+                                             </strokes>
+                                             <edges>
+                                                  <Edge fillStyle1="1" strokeStyle="1" edges="!560 461|4940 461!4940 461[5140 461 5140 661!5140 661|5140 2421!5140 2421[5140 2621 4940 2621!4940 2621|560 2621!560 2621[360 2621 360 2421!360 2421|360 661!360 661[360 461 560 461"/>
+                                             </edges>
+                                        </DOMShape>
+                                        <DOMBitmapInstance libraryItemName="background"/>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+               </layers>
+          </DOMTimeline>
+          <DOMTimeline name="materi VB" layerDepthEnabled="true">
+               <layers>
+                    <DOMLayer name="text" color="#9933CC" current="true" isSelected="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMShape>
+                                             <fills>
+                                                  <FillStyle index="1">
+                                                       <SolidColor color="#FFFFFF"/>
+                                                  </FillStyle>
+                                             </fills>
+                                             <strokes>
+                                                  <StrokeStyle index="1">
+                                                       <SolidStroke scaleMode="normal">
+                                                            <fill>
+                                                                 <SolidColor color="#FFFFFF"/>
+                                                            </fill>
+                                                       </SolidStroke>
+                                                  </StrokeStyle>
+                                             </strokes>
+                                             <edges>
+                                                  <Edge fillStyle1="1" strokeStyle="1" edges="!680 481|14120 481!14120 481[14320 481 14320 681!14320 681|14320 7640!14320 7640[14320 7840 14120 7840!14120 7840|680 7840!680 7840[480 7840 480 7640!480 7640|480 681!480 681[480 481 680 481"/>
+                                             </edges>
+                                        </DOMShape>
+                                        <DOMBitmapInstance libraryItemName="gambar 1">
+                                             <matrix>
+                                                  <Matrix a="0.450897216796875" d="0.454681396484375" tx="-7" ty="216"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                        <DOMStaticText width="562" height="44.7">
+                                             <matrix>
+                                                  <Matrix tx="157" ty="40"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>materi vocabulary</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="44.7" size="40" bitmapSize="800" face="ShowcardGothic-Reg" fillColor="#6666CC"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                        <DOMStaticText left="-9" width="98" height="13">
+                                             <matrix>
+                                                  <Matrix tx="121" ty="277.55"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>Apa itu Vocabulary?</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="13" size="9" face="SitkaText"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                        <DOMStaticText width="608" height="116.25">
+                                             <matrix>
+                                                  <Matrix tx="40" ty="111.55"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>     vocabulary (kosakata) adalah tentang kata-kata dalam suatu bahasa, mencakup pengertian, jenis-jenisnya (nouns, verbs, adjectives, adverbs), cara menguasainya (melalui konteks, latihan berbicara/menulis), dan fungsinya sebagai fondasi komunikasi untuk membangun kalimat, memahami teks, dan mengekspresikan ide secara efektif dalam bahasa Inggris maupun bahasa lain.</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="21.65" size="15" bitmapSize="300" face="SitkaText"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                                  <DOMTextRun>
+                                                       <characters> </characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="13" size="9" bitmapSize="180" face="SitkaText"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="background" color="#00FFFF" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMShape>
+                                             <fills>
+                                                  <FillStyle index="1">
+                                                       <SolidColor color="#6666CC"/>
+                                                  </FillStyle>
+                                             </fills>
+                                             <strokes>
+                                                  <StrokeStyle index="1">
+                                                       <SolidStroke scaleMode="normal">
+                                                            <fill>
+                                                                 <SolidColor color="#666666"/>
+                                                            </fill>
+                                                       </SolidStroke>
+                                                  </StrokeStyle>
+                                             </strokes>
+                                             <edges>
+                                                  <Edge fillStyle1="1" strokeStyle="1" edges="!9240 3761|10020 3761!10020 3761[10220 3761 10220 3961!10220 3961|10220 4261!10220 4261[10220 4461 10020 4461!10020 4461|9240 4461!9240 4461[9040 4461 9040 4261!9040 4261|9040 3961!9040 3961[9040 3761 9240 3761!960 621|3880 621!3880 621
+[4080 621 4080 821!4080 821|4080 2981!4080 2981[4080 3181 3880 3181!3880 3181|960 3181!960 3181[760 3181 760 2981!760 2981|760 821!760 821[760 621 960 621"/>
+                                                  <Edge cubics="!9240 4461(;9107,4461 9040,4394 9040,4261q9240 4461Q9040 4461q9040 4261);"/>
+                                                  <Edge cubics="!9040 4261(;9040,4261 9040,3961 9040,3961q9040 4261 9040 3961);"/>
+                                                  <Edge cubics="!10220 3961(;10220,3961 10220,4261 10220,4261q10220 3961 10220 4261);"/>
+                                                  <Edge cubics="!10220 4261(;10220,4394 10153,4461 10020,4461q10220 4261Q10220 4461q10020 4461);"/>
+                                                  <Edge cubics="!9240 3761(;9240,3761 10020,3761 10020,3761q9240 3761 10020 3761);"/>
+                                                  <Edge cubics="!10020 3761(;10153,3761 10220,3828 10220,3961q10020 3761Q10220 3761q10220 3961);"/>
+                                                  <Edge cubics="!10020 4461(;10020,4461 9240,4461 9240,4461q10020 4461 9240 4461);"/>
+                                                  <Edge cubics="!9040 3961(;9040,3828 9107,3761 9240,3761q9040 3961Q9040 3761q9240 3761);"/>
+                                             </edges>
+                                        </DOMShape>
+                                        <DOMBitmapInstance libraryItemName="background"/>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+               </layers>
+          </DOMTimeline>
+          <DOMTimeline name="materi RD" layerDepthEnabled="true">
+               <layers>
+                    <DOMLayer name="text" color="#9933CC" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMShape>
+                                             <fills>
+                                                  <FillStyle index="1">
+                                                       <SolidColor color="#FFFFFF"/>
+                                                  </FillStyle>
+                                             </fills>
+                                             <strokes>
+                                                  <StrokeStyle index="1">
+                                                       <SolidStroke scaleMode="normal">
+                                                            <fill>
+                                                                 <SolidColor color="#252525"/>
+                                                            </fill>
+                                                       </SolidStroke>
+                                                  </StrokeStyle>
+                                             </strokes>
+                                             <edges>
+                                                  <Edge fillStyle1="1" strokeStyle="1" edges="
+!1100 501|13660 501!13660 501[13860 501 13860 701!13860 701|13860 7440!13860 7440[13860 7640 13660 7640!13660 7640|1100 7640!1100 7640[900 7640 900 7440!900 7440|900 701!900 701[900 501 1100 501"/>
+                                                  <Edge cubics="!13660 501(;13793,501 13860,568 13860,701q13660 501Q13860 501q13860 701);"/>
+                                                  <Edge cubics="!13860 7440(;13860,7573 13793,7640 13660,7640q13860 7440Q13860 7640q13660 7640);"/>
+                                                  <Edge cubics="!13860 701(;13860,701 13860,7440 13860,7440q13860 701 13860 7440);"/>
+                                                  <Edge cubics="!900 701(;900,568 967,501 1100,501q900 701Q900 501q1100 501);"/>
+                                                  <Edge cubics="!1100 7640(;967,7640 900,7573 900,7440q1100 7640Q900 7640q900 7440);"/>
+                                                  <Edge cubics="!900 7440(;900,7440 900,701 900,701q900 7440 900 701);"/>
+                                                  <Edge cubics="!1100 501(;1100,501 13660,501 13660,501q1100 501 13660 501);"/>
+                                                  <Edge cubics="!13660 7640(;13660,7640 1100,7640 1100,7640q13660 7640 1100 7640);"/>
+                                             </edges>
+                                        </DOMShape>
+                                        <DOMStaticText width="399" height="44.7">
+                                             <matrix>
+                                                  <Matrix tx="195" ty="39.85"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>materi reading</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="44.7" size="40" bitmapSize="800" face="ShowcardGothic-Reg" fillColor="#6666CC"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                        <DOMStaticText width="584" height="139.9">
+                                             <matrix>
+                                                  <Matrix tx="59" ty="104.4"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>    reading (membaca) mencakup jenis-jenis teks (deskriptif, naratif, ekspositori, argumentatif, dll.), strategi membaca (skimming, scanning, close reading), dan keterampilan pemahaman (main idea, supporting details, inference, sinonim, context clues) untuk memahami isi teks secara mendalam, menemukan informasi spesifik, serta menganalisis tujuan dan nada penulis, khususnya dalam konteks bahasa Inggris untuk ujian atau pembelajaran.</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="21.65" size="15" bitmapSize="300" face="SitkaText"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                                  <DOMTextRun>
+                                                       <characters> </characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="16.8" size="15" bitmapSize="300" face="ShowcardGothic-Reg" fillColor="#6666CC"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="background" color="#00FFFF" current="true" isSelected="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance selected="true" libraryItemName="background"/>
                                    </elements>
                               </DOMFrame>
                          </frames>
@@ -162,7 +890,7 @@ function bp1(e:MouseEvent):void {
                                                   <Point y="0.2"/>
                                              </transformationPoint>
                                         </DOMSymbolInstance>
-                                        <DOMSymbolInstance libraryItemName="q4Grammar" symbolType="button">
+                                        <DOMSymbolInstance libraryItemName="q4Grammar" selected="true" symbolType="button">
                                              <matrix>
                                                   <Matrix a="0.574996948242188" d="0.532989501953125" tx="370.9" ty="308.05"/>
                                              </matrix>
@@ -316,317 +1044,6 @@ function bp1(e:MouseEvent):void {
                                                   <Point x="0.15" y="0.25"/>
                                              </transformationPoint>
                                         </DOMSymbolInstance>
-                                   </elements>
-                              </DOMFrame>
-                         </frames>
-                    </DOMLayer>
-               </layers>
-          </DOMTimeline>
-          <DOMTimeline name="materi" layerDepthEnabled="true">
-               <layers>
-                    <DOMLayer name="button" color="#FF800A" current="true" isSelected="true" autoNamed="false">
-                         <frames>
-                              <DOMFrame index="0" keyMode="9728" rigPropagationMatrix='{"a":5993,"b":0,"c":0,"d":5995,"tx":0,"ty":0}'>
-                                   <elements>
-                                        <DOMSymbolInstance libraryItemName="button2" name="btn2" symbolType="button" centerPoint3DX="216.05" centerPoint3DY="158.55">
-                                             <matrix>
-                                                  <Matrix a="0.549972534179688" d="0.549972534179688" tx="217.55" ty="153.55"/>
-                                             </matrix>
-                                             <transformationPoint>
-                                                  <Point x="0.25" y="0.1"/>
-                                             </transformationPoint>
-                                        </DOMSymbolInstance>
-                                        <DOMSymbolInstance libraryItemName="button3" name="btn3" symbolType="button" centerPoint3DX="217.65" centerPoint3DY="282.95">
-                                             <matrix>
-                                                  <Matrix a="0.549972534179688" d="0.54998779296875" tx="193.9" ty="282.9"/>
-                                             </matrix>
-                                             <transformationPoint>
-                                                  <Point x="0.2" y="0.1"/>
-                                             </transformationPoint>
-                                        </DOMSymbolInstance>
-                                        <DOMSymbolInstance libraryItemName="button4" name="btn4" symbolType="button" centerPoint3DX="494.85" centerPoint3DY="158.55">
-                                             <matrix>
-                                                  <Matrix a="0.549972534179688" d="0.54998779296875" tx="468.9" ty="158.5"/>
-                                             </matrix>
-                                             <transformationPoint>
-                                                  <Point x="0.2" y="0.1"/>
-                                             </transformationPoint>
-                                        </DOMSymbolInstance>
-                                        <DOMSymbolInstance libraryItemName="button5" name="btn4" symbolType="button" centerPoint3DX="491" centerPoint3DY="282.95">
-                                             <matrix>
-                                                  <Matrix a="0.549972534179688" d="0.54998779296875" tx="468.9" ty="282.9"/>
-                                             </matrix>
-                                             <transformationPoint>
-                                                  <Point x="0.2" y="0.1"/>
-                                             </transformationPoint>
-                                        </DOMSymbolInstance>
-                                   </elements>
-                              </DOMFrame>
-                         </frames>
-                    </DOMLayer>
-                    <DOMLayer name="layar" color="#9933CC" autoNamed="false">
-                         <frames>
-                              <DOMFrame index="0" keyMode="9728">
-                                   <elements>
-                                        <DOMShape>
-                                             <fills>
-                                                  <FillStyle index="1">
-                                                       <SolidColor color="#FFFFFF"/>
-                                                  </FillStyle>
-                                             </fills>
-                                             <strokes>
-                                                  <StrokeStyle index="1">
-                                                       <SolidStroke scaleMode="normal">
-                                                            <fill>
-                                                                 <SolidColor color="#666666"/>
-                                                            </fill>
-                                                       </SolidStroke>
-                                                  </StrokeStyle>
-                                             </strokes>
-                                             <edges>
-                                                  <Edge fillStyle1="1" strokeStyle="1" edges="!760 461|13980 461!13980 461[14180 461 14180 661!14180 661|14180 7680!14180 7680[14180 7880 13980 7880!13980 7880|760 7880!760 7880[560 7880 560 7680!560 7680|560 661!560 661[560 461 760 461"/>
-                                             </edges>
-                                        </DOMShape>
-                                        <DOMStaticText width="508" height="61.9">
-                                             <matrix>
-                                                  <Matrix tx="263" ty="25.05"/>
-                                             </matrix>
-                                             <textRuns>
-                                                  <DOMTextRun>
-                                                       <characters>materi</characters>
-                                                       <textAttrs>
-                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="61.9" size="50" bitmapSize="1000" face="ShowcardGothic-Reg" fillColor="#6666CC"/>
-                                                       </textAttrs>
-                                                  </DOMTextRun>
-                                             </textRuns>
-                                        </DOMStaticText>
-                                   </elements>
-                              </DOMFrame>
-                         </frames>
-                    </DOMLayer>
-                    <DOMLayer name="background" color="#00FFFF" locked="true" autoNamed="false">
-                         <frames>
-                              <DOMFrame index="0" keyMode="9728">
-                                   <elements>
-                                        <DOMShape>
-                                             <fills>
-                                                  <FillStyle index="1">
-                                                       <SolidColor color="#FFFFFF"/>
-                                                  </FillStyle>
-                                             </fills>
-                                             <strokes>
-                                                  <StrokeStyle index="1">
-                                                       <SolidStroke scaleMode="normal">
-                                                            <fill>
-                                                                 <SolidColor color="#666666"/>
-                                                            </fill>
-                                                       </SolidStroke>
-                                                  </StrokeStyle>
-                                             </strokes>
-                                             <edges>
-                                                  <Edge fillStyle1="1" strokeStyle="1" edges="!560 461|4940 461!4940 461[5140 461 5140 661!5140 661|5140 2421!5140 2421[5140 2621 4940 2621!4940 2621|560 2621!560 2621[360 2621 360 2421!360 2421|360 661!360 661[360 461 560 461"/>
-                                             </edges>
-                                        </DOMShape>
-                                        <DOMBitmapInstance libraryItemName="background"/>
-                                   </elements>
-                              </DOMFrame>
-                         </frames>
-                    </DOMLayer>
-               </layers>
-          </DOMTimeline>
-          <DOMTimeline name="materi VB" layerDepthEnabled="true">
-               <layers>
-                    <DOMLayer name="text" color="#9933CC" current="true" isSelected="true" autoNamed="false">
-                         <frames>
-                              <DOMFrame index="0" keyMode="9728">
-                                   <elements>
-                                        <DOMShape>
-                                             <fills>
-                                                  <FillStyle index="1">
-                                                       <SolidColor color="#FFFFFF"/>
-                                                  </FillStyle>
-                                             </fills>
-                                             <strokes>
-                                                  <StrokeStyle index="1">
-                                                       <SolidStroke scaleMode="normal">
-                                                            <fill>
-                                                                 <SolidColor color="#FFFFFF"/>
-                                                            </fill>
-                                                       </SolidStroke>
-                                                  </StrokeStyle>
-                                             </strokes>
-                                             <edges>
-                                                  <Edge fillStyle1="1" strokeStyle="1" edges="!680 481S6|14120 481!14120 481[14320 481 14320 681!14320 681|14320 7640!14320 7640[14320 7840 14120 7840!14120 7840|680 7840!680 7840[480 7840 480 7640!480 7640|480 681!480 681[480 481 680 481"/>
-                                             </edges>
-                                        </DOMShape>
-                                        <DOMBitmapInstance selected="true" libraryItemName="gambar 1">
-                                             <matrix>
-                                                  <Matrix a="0.450897216796875" d="0.454681396484375" tx="-7" ty="216"/>
-                                             </matrix>
-                                        </DOMBitmapInstance>
-                                        <DOMStaticText selected="true" width="562" height="49.55">
-                                             <matrix>
-                                                  <Matrix tx="157" ty="40"/>
-                                             </matrix>
-                                             <textRuns>
-                                                  <DOMTextRun>
-                                                       <characters>materi vocabulary</characters>
-                                                       <textAttrs>
-                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="49.55" size="40" bitmapSize="800" face="ShowcardGothic-Reg" fillColor="#6666CC"/>
-                                                       </textAttrs>
-                                                  </DOMTextRun>
-                                             </textRuns>
-                                        </DOMStaticText>
-                                        <DOMStaticText selected="true" left="-9" width="98" height="13">
-                                             <matrix>
-                                                  <Matrix tx="121" ty="277.55"/>
-                                             </matrix>
-                                             <textRuns>
-                                                  <DOMTextRun>
-                                                       <characters>Apa itu Vocabulary?</characters>
-                                                       <textAttrs>
-                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="13" size="9" face="SitkaText"/>
-                                                       </textAttrs>
-                                                  </DOMTextRun>
-                                             </textRuns>
-                                        </DOMStaticText>
-                                        <DOMStaticText selected="true" width="608" height="116.25">
-                                             <matrix>
-                                                  <Matrix tx="40" ty="111.55"/>
-                                             </matrix>
-                                             <textRuns>
-                                                  <DOMTextRun>
-                                                       <characters>     vocabulary (kosakata) adalah tentang kata-kata dalam suatu bahasa, mencakup pengertian, jenis-jenisnya (nouns, verbs, adjectives, adverbs), cara menguasainya (melalui konteks, latihan berbicara/menulis), dan fungsinya sebagai fondasi komunikasi untuk membangun kalimat, memahami teks, dan mengekspresikan ide secara efektif dalam bahasa Inggris maupun bahasa lain.</characters>
-                                                       <textAttrs>
-                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="21.65" size="15" bitmapSize="300" face="SitkaText"/>
-                                                       </textAttrs>
-                                                  </DOMTextRun>
-                                                  <DOMTextRun>
-                                                       <characters> </characters>
-                                                       <textAttrs>
-                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="13" size="9" bitmapSize="180" face="SitkaText"/>
-                                                       </textAttrs>
-                                                  </DOMTextRun>
-                                             </textRuns>
-                                        </DOMStaticText>
-                                   </elements>
-                              </DOMFrame>
-                         </frames>
-                    </DOMLayer>
-                    <DOMLayer name="background" color="#00FFFF" autoNamed="false">
-                         <frames>
-                              <DOMFrame index="0" keyMode="9728">
-                                   <elements>
-                                        <DOMShape>
-                                             <fills>
-                                                  <FillStyle index="1">
-                                                       <SolidColor color="#6666CC"/>
-                                                  </FillStyle>
-                                             </fills>
-                                             <strokes>
-                                                  <StrokeStyle index="1">
-                                                       <SolidStroke scaleMode="normal">
-                                                            <fill>
-                                                                 <SolidColor color="#666666"/>
-                                                            </fill>
-                                                       </SolidStroke>
-                                                  </StrokeStyle>
-                                             </strokes>
-                                             <edges>
-                                                  <Edge fillStyle1="1" strokeStyle="1" edges="!9240 3761|10020 3761!10020 3761[10220 3761 10220 3961!10220 3961|10220 4261!10220 4261[10220 4461 10020 4461!10020 4461|9240 4461!9240 4461[9040 4461 9040 4261!9040 4261|9040 3961!9040 3961[9040 3761 9240 3761!960 621|3880 621!3880 621
-[4080 621 4080 821!4080 821|4080 2981!4080 2981[4080 3181 3880 3181!3880 3181|960 3181!960 3181[760 3181 760 2981!760 2981|760 821!760 821[760 621 960 621"/>
-                                                  <Edge cubics="!9240 4461(;9107,4461 9040,4394 9040,4261q9240 4461Q9040 4461q9040 4261);"/>
-                                                  <Edge cubics="!9040 4261(;9040,4261 9040,3961 9040,3961q9040 4261 9040 3961);"/>
-                                                  <Edge cubics="!10220 3961(;10220,3961 10220,4261 10220,4261q10220 3961 10220 4261);"/>
-                                                  <Edge cubics="!10220 4261(;10220,4394 10153,4461 10020,4461q10220 4261Q10220 4461q10020 4461);"/>
-                                                  <Edge cubics="!9240 3761(;9240,3761 10020,3761 10020,3761q9240 3761 10020 3761);"/>
-                                                  <Edge cubics="!10020 3761(;10153,3761 10220,3828 10220,3961q10020 3761Q10220 3761q10220 3961);"/>
-                                                  <Edge cubics="!10020 4461(;10020,4461 9240,4461 9240,4461q10020 4461 9240 4461);"/>
-                                                  <Edge cubics="!9040 3961(;9040,3828 9107,3761 9240,3761q9040 3961Q9040 3761q9240 3761);"/>
-                                             </edges>
-                                        </DOMShape>
-                                        <DOMBitmapInstance libraryItemName="background"/>
-                                   </elements>
-                              </DOMFrame>
-                         </frames>
-                    </DOMLayer>
-               </layers>
-          </DOMTimeline>
-          <DOMTimeline name="materi RD" layerDepthEnabled="true">
-               <layers>
-                    <DOMLayer name="text" color="#9933CC" current="true" isSelected="true" autoNamed="false">
-                         <frames>
-                              <DOMFrame index="0" keyMode="9728">
-                                   <elements>
-                                        <DOMShape>
-                                             <fills>
-                                                  <FillStyle index="1">
-                                                       <SolidColor color="#FFFFFF"/>
-                                                  </FillStyle>
-                                             </fills>
-                                             <strokes>
-                                                  <StrokeStyle index="1">
-                                                       <SolidStroke scaleMode="normal">
-                                                            <fill>
-                                                                 <SolidColor color="#252525"/>
-                                                            </fill>
-                                                       </SolidStroke>
-                                                  </StrokeStyle>
-                                             </strokes>
-                                             <edges>
-                                                  <Edge fillStyle1="1" strokeStyle="1" edges="
-!1100 501|13660 501!13660 501[13860 501 13860 701!13860 701|13860 7440!13860 7440[13860 7640 13660 7640!13660 7640|1100 7640!1100 7640[900 7640 900 7440!900 7440|900 701!900 701[900 501 1100 501"/>
-                                                  <Edge cubics="!13660 501(;13793,501 13860,568 13860,701q13660 501Q13860 501q13860 701);"/>
-                                                  <Edge cubics="!13860 7440(;13860,7573 13793,7640 13660,7640q13860 7440Q13860 7640q13660 7640);"/>
-                                                  <Edge cubics="!13860 701(;13860,701 13860,7440 13860,7440q13860 701 13860 7440);"/>
-                                                  <Edge cubics="!900 701(;900,568 967,501 1100,501q900 701Q900 501q1100 501);"/>
-                                                  <Edge cubics="!1100 7640(;967,7640 900,7573 900,7440q1100 7640Q900 7640q900 7440);"/>
-                                                  <Edge cubics="!900 7440(;900,7440 900,701 900,701q900 7440 900 701);"/>
-                                                  <Edge cubics="!1100 501(;1100,501 13660,501 13660,501q1100 501 13660 501);"/>
-                                                  <Edge cubics="!13660 7640(;13660,7640 1100,7640 1100,7640q13660 7640 1100 7640);"/>
-                                             </edges>
-                                        </DOMShape>
-                                        <DOMStaticText width="399" height="49.55">
-                                             <matrix>
-                                                  <Matrix tx="195" ty="39.85"/>
-                                             </matrix>
-                                             <textRuns>
-                                                  <DOMTextRun>
-                                                       <characters>materi reading</characters>
-                                                       <textAttrs>
-                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="49.55" size="40" bitmapSize="800" face="ShowcardGothic-Reg" fillColor="#6666CC"/>
-                                                       </textAttrs>
-                                                  </DOMTextRun>
-                                             </textRuns>
-                                        </DOMStaticText>
-                                        <DOMStaticText width="584" height="163.55">
-                                             <matrix>
-                                                  <Matrix tx="59" ty="104.4"/>
-                                             </matrix>
-                                             <textRuns>
-                                                  <DOMTextRun>
-                                                       <characters>    reading (membaca) mencakup jenis-jenis teks (deskriptif, naratif, ekspositori, argumentatif, dll.), strategi membaca (skimming, scanning, close reading), dan keterampilan pemahaman (main idea, supporting details, inference, sinonim, context clues) untuk memahami isi teks secara mendalam, menemukan informasi spesifik, serta menganalisis tujuan dan nada penulis, khususnya dalam konteks bahasa Inggris untuk ujian atau pembelajaran.</characters>
-                                                       <textAttrs>
-                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="21.65" size="15" bitmapSize="300" face="SitkaText"/>
-                                                       </textAttrs>
-                                                  </DOMTextRun>
-                                                  <DOMTextRun>
-                                                       <characters> </characters>
-                                                       <textAttrs>
-                                                            <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="18.55" size="15" bitmapSize="300" face="ShowcardGothic-Reg" fillColor="#6666CC"/>
-                                                       </textAttrs>
-                                                  </DOMTextRun>
-                                             </textRuns>
-                                        </DOMStaticText>
-                                   </elements>
-                              </DOMFrame>
-                         </frames>
-                    </DOMLayer>
-                    <DOMLayer name="background" color="#00FFFF" autoNamed="false">
-                         <frames>
-                              <DOMFrame index="0" keyMode="9728">
-                                   <elements>
-                                        <DOMBitmapInstance libraryItemName="background"/>
                                    </elements>
                               </DOMFrame>
                          </frames>
@@ -900,22 +1317,25 @@ function bp1(e:MouseEvent):void {
      </swatchLists>
      <PrinterSettings/>
      <publishHistory>
+          <PublishItem publishSize="3097164" publishTime="1765892270"/>
+          <PublishItem publishSize="3097164" publishTime="1765892231"/>
+          <PublishItem publishSize="3097140" publishTime="1765892157"/>
+          <PublishItem publishSize="3097140" publishTime="1765892142"/>
+          <PublishItem publishSize="3095959" publishTime="1765891910"/>
+          <PublishItem publishSize="3097150" publishTime="1765891675"/>
+          <PublishItem publishSize="3097150" publishTime="1765891516"/>
+          <PublishItem publishSize="3097150" publishTime="1765891506"/>
+          <PublishItem publishSize="3092473" publishTime="1765886032"/>
+          <PublishItem publishSize="3092847" publishTime="1765885826"/>
+          <PublishItem publishSize="3092847" publishTime="1765885638"/>
+          <PublishItem publishSize="3092827" publishTime="1765885615"/>
+          <PublishItem publishSize="3092827" publishTime="1765885605"/>
+          <PublishItem publishSize="3092457" publishTime="1765885500"/>
+          <PublishItem publishSize="3092457" publishTime="1765885492"/>
+          <PublishItem publishSize="3092457" publishTime="1765885480"/>
+          <PublishItem publishSize="56773" publishTime="1765879950"/>
           <PublishItem publishSize="55556" publishTime="1765862296"/>
           <PublishItem publishSize="48466" publishTime="1765860528"/>
           <PublishItem publishSize="48466" publishTime="1765860500"/>
-          <PublishItem publishSize="48454" publishTime="1765860381"/>
-          <PublishItem publishSize="48463" publishTime="1765859049"/>
-          <PublishItem publishSize="48463" publishTime="1765858964"/>
-          <PublishItem publishSize="48468" publishTime="1765858881"/>
-          <PublishItem publishSize="47797" publishTime="1765858282"/>
-          <PublishItem publishSize="47794" publishTime="1765858124"/>
-          <PublishItem publishSize="47794" publishTime="1765854474"/>
-          <PublishItem publishSize="47794" publishTime="1765854438"/>
-          <PublishItem publishSize="47794" publishTime="1765854048"/>
-          <PublishItem publishSize="47794" publishTime="1765853992"/>
-          <PublishItem publishSize="47794" publishTime="1765853892"/>
-          <PublishItem publishSize="47794" publishTime="1765853817"/>
-          <PublishItem publishSize="13376" publishTime="1765847953"/>
-          <PublishItem publishSize="12005" publishTime="1765846931"/>
      </publishHistory>
 </DOMDocument>

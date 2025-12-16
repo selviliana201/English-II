@@ -1,0 +1,43 @@
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="listening/q2Listening" itemID="694139b4-000001a7" linkageExportForAS="true" linkageClassName="q2Listening" symbolType="button" lastModified="1765887119">
+  <timeline>
+    <DOMTimeline name="q2Listening">
+      <layers>
+        <DOMLayer name="Layer_1" color="#00FFFF" current="true" isSelected="true">
+          <frames>
+            <DOMFrame index="0" keyMode="9728">
+              <elements>
+                <DOMGroup selected="true">
+                  <members>
+                    <DOMShape selected="true">
+                      <fills>
+                        <FillStyle index="1">
+                          <SolidColor color="#E7C8B7"/>
+                        </FillStyle>
+                      </fills>
+                      <edges>
+                        <Edge fillStyle1="1" edges="!-9226 -733|9226 -733!9226 -733[9564 -733 9564 -460!9564 -460|9564 461!9564 461[9564 734 9226 734!9226 734|-9226 734!-9226 734[-9564 734 -9564 461!-9564 461|-9564 -460!-9564 -460[-9564 -733 -9226 -733"/>
+                      </edges>
+                    </DOMShape>
+                    <DOMStaticText fontRenderingMode="standard" width="30.75" height="27.95" autoExpand="true" isSelectable="false">
+                      <matrix>
+                        <Matrix tx="-450.35" ty="-15.15"/>
+                      </matrix>
+                      <textRuns>
+                        <DOMTextRun>
+                          <characters>B. </characters>
+                          <textAttrs>
+                            <DOMTextAttrs aliasText="false" lineHeight="27.95" size="25" bitmapSize="500" face="ArialMT"/>
+                          </textAttrs>
+                        </DOMTextRun>
+                      </textRuns>
+                    </DOMStaticText>
+                  </members>
+                </DOMGroup>
+              </elements>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+      </layers>
+    </DOMTimeline>
+  </timeline>
+</DOMSymbolItem>

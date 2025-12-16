@@ -25,12 +25,12 @@
                     </StrokeStyle>
                   </strokes>
                   <edges>
-                    <Edge fillStyle0="1" fillStyle1="2" strokeStyle="1" edges="!3218 -839[3220 -820 3220 -799!3220 -799|3220 481!3220 481[3220 681 3020 681!3020 681|-1520 681"/>
                     <Edge fillStyle1="1" strokeStyle="1" edges="!3218 -839|3220 -839!3220 -839[3420 -839 3420 -639!3420 -639|3420 800!3420 800[3420 1000 3220 1000!3220 1000|-1320 1000!-1320 1000[-1520 1000 -1520 800!-1520 800|-1520 681"/>
+                    <Edge fillStyle0="1" fillStyle1="2" strokeStyle="1" edges="!3218 -839[3220 -820 3220 -799!3220 -799|3220 481!3220 481[3220 681 3020 681!3020 681|-1520 681"/>
                     <Edge fillStyle1="2" strokeStyle="1" edges="!-1520 681|-1620 681!-1620 681[-1820 681 -1820 481!-1820 481|-1820 -799!-1820 -799[-1820 -999 -1620 -999!-1620 -999|3020 -999!3020 -999[3199 -999 3218 -839"/>
                   </edges>
                 </DOMShape>
-                <DOMStaticText width="225" height="37.15">
+                <DOMStaticText width="225" height="33.5">
                   <matrix>
                     <Matrix tx="-42" ty="-33"/>
                   </matrix>
@@ -38,7 +38,7 @@
                     <DOMTextRun>
                       <characters>Listening</characters>
                       <textAttrs>
-                        <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="37.15" size="30" bitmapSize="600" face="ShowcardGothic-Reg" fillColor="#FFFFFF"/>
+                        <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="33.5" size="30" bitmapSize="600" face="ShowcardGothic-Reg" fillColor="#FFFFFF"/>
                       </textAttrs>
                     </DOMTextRun>
                   </textRuns>

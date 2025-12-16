@@ -1,8 +1,29 @@
-<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="submit" itemID="693fc2ec-00000151" symbolType="button" lastModified="1765862489">
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="submit" itemID="693fc2ec-00000151" symbolType="button" lastModified="1765884417">
   <timeline>
     <DOMTimeline name="submit">
       <layers>
-        <DOMLayer name="Layer_1" color="#00FFFF" current="true" isSelected="true">
+        <DOMLayer name="Layer_2" color="#9933CC" current="true" isSelected="true" autoNamed="false">
+          <frames>
+            <DOMFrame index="0" keyMode="9728">
+              <elements>
+                <DOMStaticText fontRenderingMode="standard" width="169.35" height="27.7" isSelectable="false">
+                  <matrix>
+                    <Matrix tx="216.2" ty="46.65"/>
+                  </matrix>
+                  <textRuns>
+                    <DOMTextRun>
+                      <characters>SUBMIT</characters>
+                      <textAttrs>
+                        <DOMTextAttrs aliasText="false" lineHeight="27.7" size="25" bitmapSize="500" face="TimesNewRomanPSMT"/>
+                      </textAttrs>
+                    </DOMTextRun>
+                  </textRuns>
+                </DOMStaticText>
+              </elements>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+        <DOMLayer name="Layer_1" color="#00FFFF">
           <frames>
             <DOMFrame index="0" keyMode="9728">
               <elements>
@@ -26,23 +47,10 @@
                   </strokes>
                   <edges>
                     <Edge fillStyle1="1" strokeStyle="1" edges="!3593 1727[3409 #674.CE 3409 1380!3409 1380|3409 990!3409 990[3409 615 3757 615!3757 615|7322 615!7322 615[#1D1E.09 615 7536 669"/>
-                    <Edge fillStyle1="2" strokeStyle="1" edges="!7536 669[7751 #2DB.CE 7751 1027!7751 1027|7751 1481!7751 1481[7751 1857 7404 1857!7404 1857|3882 1857!3882 1857[#E5D.7E 1857 3593 1727"/>
                     <Edge fillStyle0="2" fillStyle1="1" strokeStyle="1" edges="!7536 669[7670 #2F5.47 7670 990!7670 990|7670 1380!7670 1380[7670 1755 7322 1755!7322 1755|3757 1755!3757 1755[#E4E.2A 1755 3593 1727"/>
+                    <Edge fillStyle1="2" strokeStyle="1" edges="!7536 669[7751 #2DB.CE 7751 1027!7751 1027|7751 1481!7751 1481[7751 1857 7404 1857!7404 1857|3882 1857!3882 1857[#E5D.7E 1857 3593 1727"/>
                   </edges>
                 </DOMShape>
-                <DOMStaticText fontRenderingMode="standard" width="185.05" height="28.05" isSelectable="false">
-                  <matrix>
-                    <Matrix tx="200.5" ty="41.8"/>
-                  </matrix>
-                  <textRuns>
-                    <DOMTextRun>
-                      <characters>BERIKUTNYA</characters>
-                      <textAttrs>
-                        <DOMTextAttrs aliasText="false" lineHeight="28.05" size="25" bitmapSize="500" face="BerlinSansFBDemi-Bold" fillColor="#FFFFFF"/>
-                      </textAttrs>
-                    </DOMTextRun>
-                  </textRuns>
-                </DOMStaticText>
               </elements>
             </DOMFrame>
           </frames>

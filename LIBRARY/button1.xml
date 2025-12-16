@@ -1,6 +1,6 @@
-<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="button1" itemID="6940ad0e-000001ad" linkageExportForAS="true" linkageClassName="button1" symbolType="button" lastModified="1765846893">
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="button1" itemID="6940ad0e-000001ad" linkageExportForAS="true" linkageClassName="button1" symbolType="button" lastModified="1765883972">
   <timeline>
-    <DOMTimeline name="button1" currentFrame="2">
+    <DOMTimeline name="button1">
       <layers>
         <DOMLayer name="Layer_1" color="#00FFFF" current="true" isSelected="true">
           <frames>
@@ -30,7 +30,7 @@
                     <Edge fillStyle0="1" fillStyle1="2" strokeStyle="1" edges="!2120 41|2120 1560!2120 1560[2120 1760 1920 1760!1920 1760|-3180 1760"/>
                   </edges>
                 </DOMShape>
-                <DOMStaticText width="232" height="61.9">
+                <DOMStaticText width="232" height="55.85">
                   <matrix>
                     <Matrix tx="-109" ty="-3.7"/>
                   </matrix>
@@ -38,7 +38,7 @@
                     <DOMTextRun>
                       <characters>play</characters>
                       <textAttrs>
-                        <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="61.9" size="50" bitmapSize="1000" face="ShowcardGothic-Reg" fillColor="#FFFFFF"/>
+                        <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="55.85" size="50" bitmapSize="1000" face="ShowcardGothic-Reg" fillColor="#FFFFFF"/>
                       </textAttrs>
                     </DOMTextRun>
                   </textRuns>
@@ -77,7 +77,7 @@
                     <Edge fillStyle0="2" fillStyle1="1" strokeStyle="1" edges="!2120 41S7|2120 1560!2120 1560[2120 1760 1920 1760!1920 1760|-3180 1760"/>
                   </edges>
                 </DOMShape>
-                <DOMStaticText selected="true" width="232" height="61.9">
+                <DOMStaticText selected="true" width="232" height="55.85">
                   <matrix>
                     <Matrix a="0.899993896484375" d="0.899993896484375" tx="-100.6" ty="1.35"/>
                   </matrix>
@@ -88,7 +88,7 @@
                     <DOMTextRun>
                       <characters>play</characters>
                       <textAttrs>
-                        <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="61.9" size="50" bitmapSize="1000" face="ShowcardGothic-Reg" fillColor="#FFFFFF"/>
+                        <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="55.85" size="50" bitmapSize="1000" face="ShowcardGothic-Reg" fillColor="#FFFFFF"/>
                       </textAttrs>
                     </DOMTextRun>
                   </textRuns>
