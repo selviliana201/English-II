@@ -1,0 +1,103 @@
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="button1" itemID="6940ad0e-000001ad" linkageExportForAS="true" linkageClassName="button1" symbolType="button" lastModified="1765846893">
+  <timeline>
+    <DOMTimeline name="button1" currentFrame="2">
+      <layers>
+        <DOMLayer name="Layer_1" color="#00FFFF" current="true" isSelected="true">
+          <frames>
+            <DOMFrame index="0" duration="2" keyMode="9728">
+              <elements>
+                <DOMShape>
+                  <fills>
+                    <FillStyle index="1">
+                      <SolidColor color="#CCCCCC"/>
+                    </FillStyle>
+                    <FillStyle index="2">
+                      <SolidColor color="#6666CC"/>
+                    </FillStyle>
+                  </fills>
+                  <strokes>
+                    <StrokeStyle index="1">
+                      <SolidStroke scaleMode="normal">
+                        <fill>
+                          <SolidColor color="#666666"/>
+                        </fill>
+                      </SolidStroke>
+                    </StrokeStyle>
+                  </strokes>
+                  <edges>
+                    <Edge fillStyle1="2" strokeStyle="1" edges="!-3180 1760|-3520 1760!-3520 1760[-3720 1760 -3720 1560!-3720 1560|-3720 -199!-3720 -199[-3720 -399 -3520 -399!-3520 -399|1920 -399!1920 -399[2120 -399 2120 -199!2120 -199|2120 41"/>
+                    <Edge fillStyle1="1" strokeStyle="1" edges="!2120 41|2500 41!2500 41[2700 41 2700 241!2700 241|2700 2080!2700 2080[2700 2280 2500 2280!2500 2280|-2980 2280!-2980 2280[-3180 2280 -3180 2080!-3180 2080|-3180 1760"/>
+                    <Edge fillStyle0="1" fillStyle1="2" strokeStyle="1" edges="!2120 41|2120 1560!2120 1560[2120 1760 1920 1760!1920 1760|-3180 1760"/>
+                  </edges>
+                </DOMShape>
+                <DOMStaticText width="232" height="61.9">
+                  <matrix>
+                    <Matrix tx="-109" ty="-3.7"/>
+                  </matrix>
+                  <textRuns>
+                    <DOMTextRun>
+                      <characters>play</characters>
+                      <textAttrs>
+                        <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="61.9" size="50" bitmapSize="1000" face="ShowcardGothic-Reg" fillColor="#FFFFFF"/>
+                      </textAttrs>
+                    </DOMTextRun>
+                  </textRuns>
+                </DOMStaticText>
+              </elements>
+            </DOMFrame>
+            <DOMFrame index="2" keyMode="9728">
+              <elements>
+                <DOMShape selected="true" isFloating="true">
+                  <matrix>
+                    <Matrix a="0.899993896484375" d="0.899993896484375" tx="-2.55" ty="4.7"/>
+                  </matrix>
+                  <transformationPoint>
+                    <Point x="-25.5" y="47"/>
+                  </transformationPoint>
+                  <fills>
+                    <FillStyle index="1">
+                      <SolidColor color="#6666CC"/>
+                    </FillStyle>
+                    <FillStyle index="2">
+                      <SolidColor color="#CCCCCC"/>
+                    </FillStyle>
+                  </fills>
+                  <strokes>
+                    <StrokeStyle index="1">
+                      <SolidStroke scaleMode="normal">
+                        <fill>
+                          <SolidColor color="#666666"/>
+                        </fill>
+                      </SolidStroke>
+                    </StrokeStyle>
+                  </strokes>
+                  <edges>
+                    <Edge fillStyle1="1" strokeStyle="1" edges="!-3180 1760S6|-3520 1760!-3520 1760[-3720 1760 -3720 1560!-3720 1560|-3720 -199!-3720 -199[-3720 -399 -3520 -399!-3520 -399|1920 -399!1920 -399[2120 -399 2120 -199!2120 -199|2120 41"/>
+                    <Edge fillStyle1="2" strokeStyle="1" edges="!2120 41S6|2500 41!2500 41[2700 41 2700 241!2700 241|2700 2080!2700 2080[2700 2280 2500 2280!2500 2280|-2980 2280!-2980 2280[-3180 2280 -3180 2080!-3180 2080|-3180 1760"/>
+                    <Edge fillStyle0="2" fillStyle1="1" strokeStyle="1" edges="!2120 41S7|2120 1560!2120 1560[2120 1760 1920 1760!1920 1760|-3180 1760"/>
+                  </edges>
+                </DOMShape>
+                <DOMStaticText selected="true" width="232" height="61.9">
+                  <matrix>
+                    <Matrix a="0.899993896484375" d="0.899993896484375" tx="-100.6" ty="1.35"/>
+                  </matrix>
+                  <transformationPoint>
+                    <Point x="115.95" y="30.95"/>
+                  </transformationPoint>
+                  <textRuns>
+                    <DOMTextRun>
+                      <characters>play</characters>
+                      <textAttrs>
+                        <DOMTextAttrs alignment="justify" aliasText="false" lineHeight="61.9" size="50" bitmapSize="1000" face="ShowcardGothic-Reg" fillColor="#FFFFFF"/>
+                      </textAttrs>
+                    </DOMTextRun>
+                  </textRuns>
+                </DOMStaticText>
+              </elements>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+      </layers>
+    </DOMTimeline>
+  </timeline>
+</DOMSymbolItem>
