@@ -1,0 +1,41 @@
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="q1Grammar" itemID="693fc2cf-00000140" symbolType="button" lastModified="1765858626">
+  <timeline>
+    <DOMTimeline name="q1Grammar">
+      <layers>
+        <DOMLayer name="Layer_1" color="#00FFFF" current="true" isSelected="true">
+          <frames>
+            <DOMFrame index="0" keyMode="9728">
+              <elements>
+                <DOMGroup>
+                  <members>
+                    <DOMRectangleObject objectWidth="452.6" objectHeight="43" x="97.85" y="151.6" selected="true" lockFlag="true" topLeftRadius="8" topRightRadius="8" bottomLeftRadius="8" bottomRightRadius="8">
+                      <matrix>
+                        <Matrix a="2.11309814453125" d="1.70550537109375" tx="-684.95" ty="-295.2"/>
+                      </matrix>
+                      <fill>
+                        <SolidColor color="#E7C8B7"/>
+                      </fill>
+                    </DOMRectangleObject>
+                    <DOMStaticText selected="true" fontRenderingMode="standard" width="58.55" height="27.95" autoExpand="true" isSelectable="false">
+                      <matrix>
+                        <Matrix tx="-453.15" ty="-14.55"/>
+                      </matrix>
+                      <textRuns>
+                        <DOMTextRun>
+                          <characters>A. go</characters>
+                          <textAttrs>
+                            <DOMTextAttrs aliasText="false" lineHeight="27.95" size="25" bitmapSize="500" face="ArialMT"/>
+                          </textAttrs>
+                        </DOMTextRun>
+                      </textRuns>
+                    </DOMStaticText>
+                  </members>
+                </DOMGroup>
+              </elements>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+      </layers>
+    </DOMTimeline>
+  </timeline>
+</DOMSymbolItem>

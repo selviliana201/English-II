@@ -1,19 +1,27 @@
-<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" width="736" height="414" frameRate="30" currentTimeline="3" xflVersion="22.02" creatorInfo="Adobe Animate" platform="Windows" versionInfo="Saved by Animate Windows 22.0 build 214" majorVersion="22" buildNumber="214" viewAngle3D="69.7231691566374" vanishingPoint3DX="368" vanishingPoint3DY="207" nextSceneIdentifier="5" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false" filetypeGUID="DD0DDBBF-5BEF-45B2-9F24-A3048D2A676F" fileGUID="C8B9027958A36F4399A95B71AAAADE98">
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" width="736" height="414" frameRate="30" currentTimeline="2" xflVersion="22.02" creatorInfo="Adobe Animate" platform="Windows" versionInfo="Saved by Animate Windows 22.0 build 214" majorVersion="22" buildNumber="214" viewAngle3D="69.7231691566374" vanishingPoint3DX="368" vanishingPoint3DY="207" nextSceneIdentifier="7" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false" filetypeGUID="DD0DDBBF-5BEF-45B2-9F24-A3048D2A676F" fileGUID="C8B9027958A36F4399A95B71AAAADE98">
      <media>
-          <DOMBitmapItem name="background" itemID="6940ae83-000001ae" sourceExternalFilepath="./LIBRARY/background.jpg" sourceLastImported="1765846659" externalFileCRC32="350709987" externalFileSize="11055" allowSmoothing="true" quality="50" href="background.jpg" bitmapDataHRef="M 1 1765846150.dat" frameRight="14720" frameBottom="8280" isJPEG="true"/>
-          <DOMBitmapItem name="gambar 1" itemID="6940b5d6-000001e2" sourceExternalFilepath="./LIBRARY/gambar 1.png" sourceLastImported="1765848534" externalFileCRC32="2904065569" externalFileSize="156763" allowSmoothing="true" originalCompressionType="lossless" quality="50" href="gambar 1.png" bitmapDataHRef="M 2 1765848528.dat" frameRight="9980" frameBottom="9980"/>
+          <DOMBitmapItem name="background" itemID="6940ae83-000001ae" sourceExternalFilepath="../English II/LIBRARY/background.jpg" sourceLastImported="1765846659" externalFileSize="11055" allowSmoothing="true" quality="50" href="background.jpg" bitmapDataHRef="M 1 1765846150.dat" frameRight="14720" frameBottom="8280" isJPEG="true"/>
+          <DOMBitmapItem name="gambar 1" itemID="6940b5d6-000001e2" sourceExternalFilepath="../English II/LIBRARY/gambar 1.png" sourceLastImported="1765848534" externalFileSize="156763" allowSmoothing="true" originalCompressionType="lossless" quality="50" href="gambar 1.png" bitmapDataHRef="M 2 1765848528.dat" frameRight="9980" frameBottom="9980"/>
      </media>
      <symbols>
+          <Include href="BtnBack.xml" itemIcon="0" loadImmediate="false" itemID="6940e8a1-00000163" lastModified="1765862287"/>
+          <Include href="BtnNext.xml" itemIcon="0" loadImmediate="false" itemID="6940ebd1-00000175" lastModified="1765862430"/>
           <Include href="button1.xml" itemIcon="0" itemID="6940ad0e-000001ad" lastModified="1765846893"/>
           <Include href="button2.xml" itemIcon="0" itemID="6940b0cc-000001be" lastModified="1765847488"/>
           <Include href="button3.xml" itemIcon="0" itemID="6940b222-000001c3" lastModified="1765847637"/>
           <Include href="button4.xml" itemIcon="0" loadImmediate="false" itemID="6940b277-000001ca" lastModified="1765847714"/>
           <Include href="button5.xml" itemIcon="0" loadImmediate="false" itemID="6940b2e7-000001d1" lastModified="1765847833"/>
+          <Include href="q1Grammar.xml" itemIcon="0" loadImmediate="false" itemID="693fc2cf-00000140" lastModified="1765858626"/>
+          <Include href="q1GrammarBenar.xml" itemIcon="0" loadImmediate="false" itemID="6940dbfc-00000136" lastModified="1765858300"/>
+          <Include href="q2Grammar.xml" itemIcon="0" loadImmediate="false" itemID="693fc2d6-00000145" lastModified="1765856499"/>
+          <Include href="q3Grammar.xml" itemIcon="0" loadImmediate="false" itemID="693fc2de-00000149" lastModified="1765856639"/>
+          <Include href="q4Grammar.xml" itemIcon="0" loadImmediate="false" itemID="693fc2e5-0000014d" lastModified="1765856692"/>
+          <Include href="submit.xml" itemIcon="0" loadImmediate="false" itemID="693fc2ec-00000151" lastModified="1765862489"/>
      </symbols>
      <timelines>
           <DOMTimeline name="home" layerDepthEnabled="true">
                <layers>
-                    <DOMLayer name="action" color="#9933CC" current="true" isSelected="true" autoNamed="false">
+                    <DOMLayer name="action" color="#9933CC" autoNamed="false">
                          <frames>
                               <DOMFrame index="0" keyMode="9728">
                                    <Actionscript>
@@ -37,7 +45,7 @@ function bp1(e:MouseEvent):void {
                               </DOMFrame>
                          </frames>
                     </DOMLayer>
-                    <DOMLayer name="text" color="#9933CC" autoNamed="false">
+                    <DOMLayer name="text" color="#9933CC" current="true" isSelected="true" autoNamed="false">
                          <frames>
                               <DOMFrame index="0" keyMode="9728" rigPropagationMatrix='{"a":36043,"b":0,"c":0,"d":36043,"tx":0,"ty":0}'>
                                    <elements>
@@ -54,7 +62,7 @@ function bp1(e:MouseEvent):void {
                                                   </DOMTextRun>
                                              </textRuns>
                                         </DOMStaticText>
-                                        <DOMSymbolInstance libraryItemName="button1" name="btnplay1" symbolType="button" centerPoint3DX="369.5" centerPoint3DY="279.85">
+                                        <DOMSymbolInstance libraryItemName="button1" name="btnplay1" selected="true" symbolType="button" centerPoint3DX="369.5" centerPoint3DY="279.85">
                                              <matrix>
                                                   <Matrix a="0.549972534179688" d="0.549972534179688" tx="383.35" ty="253.9"/>
                                              </matrix>
@@ -71,6 +79,243 @@ function bp1(e:MouseEvent):void {
                               <DOMFrame index="0" keyMode="9728">
                                    <elements>
                                         <DOMBitmapInstance libraryItemName="background"/>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+               </layers>
+          </DOMTimeline>
+          <DOMTimeline name="q1grammar" layerDepthEnabled="true">
+               <layers>
+                    <DOMLayer name="Layer_1" color="#00FFFF" current="true" isSelected="true">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMShape>
+                                             <fills>
+                                                  <FillStyle index="1">
+                                                       <SolidColor color="#E3CCCC"/>
+                                                  </FillStyle>
+                                             </fills>
+                                             <edges>
+                                                  <Edge fillStyle1="1" edges="!14720 8280|0 8280!0 8280|0 0!0 0|14720 0!14720 0|14720 8280"/>
+                                             </edges>
+                                        </DOMShape>
+                                        <DOMRectangleObject objectWidth="274.95" objectHeight="35.8" x="84.35" y="26.55" lockFlag="true" topLeftRadius="8" topRightRadius="8" bottomLeftRadius="8" bottomRightRadius="8">
+                                             <matrix>
+                                                  <Matrix a="2.30680847167969" d="1.37332153320312" tx="-142.7" ty="-19.05"/>
+                                             </matrix>
+                                             <fill>
+                                                  <SolidColor color="#F8FFFF"/>
+                                             </fill>
+                                        </DOMRectangleObject>
+                                        <DOMRectangleObject objectWidth="262.5" objectHeight="306.45" x="84.35" y="115.7" lockFlag="true" topLeftRadius="17" topRightRadius="17" bottomLeftRadius="17" bottomRightRadius="17">
+                                             <matrix>
+                                                  <Matrix a="2.41593933105469" d="0.99114990234375" tx="-151.9" ty="-33.5"/>
+                                             </matrix>
+                                             <fill>
+                                                  <SolidColor color="#F7FFFF"/>
+                                             </fill>
+                                        </DOMRectangleObject>
+                                        <DOMStaticText fontRenderingMode="standard" width="82.35" height="16.8" isSelectable="false">
+                                             <matrix>
+                                                  <Matrix a="1.45437622070312" d="0.923675537109375" tx="328.05" ty="20.8"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="-1.9" y="29.2"/>
+                                             </transformationPoint>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>Grammar</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs aliasText="false" lineHeight="16.8" size="15" bitmapSize="300" face="ArialMT"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                        <DOMStaticText fontRenderingMode="standard" width="91.1" height="26.8" isSelectable="false">
+                                             <matrix>
+                                                  <Matrix d="0.923675537109375" tx="331.95" ty="40"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>Soal 1/5</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs aliasText="false" lineHeight="26.8" size="19" face="Arial-Black"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                        <DOMSymbolInstance libraryItemName="q2Grammar" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.574996948242188" d="0.532989501953125" tx="371" ty="206.65"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="0.1" y="0.2"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="q3Grammar" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.574996948242188" d="0.532989501953125" tx="371" ty="258.5"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point y="0.2"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="q4Grammar" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.574996948242188" d="0.532989501953125" tx="370.9" ty="308.05"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="0.1" y="0.1"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="q1GrammarBenar" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.574996948242188" d="0.532989501953125" tx="370.9" ty="155.3"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point y="-15.95"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMStaticText fontRenderingMode="standard" width="223.85" height="19" autoExpand="true" isSelectable="false">
+                                             <matrix>
+                                                  <Matrix tx="98.05" ty="101.5"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>1. She ... to school every day </characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs aliasText="false" lineHeight="19" size="17" bitmapSize="340" face="ArialMT" fillColor="#333333"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                        <DOMSymbolInstance libraryItemName="BtnBack" symbolType="button">
+                                             <matrix>
+                                                  <Matrix tx="28.05" ty="329.1"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+               </layers>
+          </DOMTimeline>
+          <DOMTimeline name="q2grammar" layerDepthEnabled="true">
+               <layers>
+                    <DOMLayer name="Layer_1" color="#00FFFF" current="true" isSelected="true">
+                         <frames>
+                              <DOMFrame index="0" keyMode="9728">
+                                   <elements>
+                                        <DOMShape>
+                                             <fills>
+                                                  <FillStyle index="1">
+                                                       <SolidColor color="#E3CCCC"/>
+                                                  </FillStyle>
+                                             </fills>
+                                             <edges>
+                                                  <Edge fillStyle1="1" edges="!0 0|14720 0!14720 0|14720 8280!14720 8280|0 8280!0 8280|0 0"/>
+                                             </edges>
+                                        </DOMShape>
+                                        <DOMRectangleObject objectWidth="274.95" objectHeight="20.5" x="84.35" y="26.55" lockFlag="true" topLeftRadius="8" topRightRadius="8" bottomLeftRadius="8" bottomRightRadius="8">
+                                             <matrix>
+                                                  <Matrix a="2.30674743652344" d="1.94694519042969" tx="-143.8" ty="-39.25"/>
+                                             </matrix>
+                                             <fill>
+                                                  <SolidColor color="#F8FFFF"/>
+                                             </fill>
+                                        </DOMRectangleObject>
+                                        <DOMRectangleObject objectWidth="262.5" objectHeight="175.55" x="84.35" y="115.7" lockFlag="true" topLeftRadius="17" topRightRadius="17" bottomLeftRadius="17" bottomRightRadius="17">
+                                             <matrix>
+                                                  <Matrix a="2.41587829589844" d="1.4051513671875" tx="-105.75" ty="4.75"/>
+                                             </matrix>
+                                             <fill>
+                                                  <SolidColor color="#F7FFFF"/>
+                                             </fill>
+                                        </DOMRectangleObject>
+                                        <DOMStaticText selected="true" fontRenderingMode="standard" width="83.35" height="57.9" isSelectable="false">
+                                             <matrix>
+                                                  <Matrix a="0.977569580078125" d="1.30949401855469" tx="423.05" ty="15.05"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>Grammar</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs aliasText="false" lineHeight="27.95" size="25" bitmapSize="500" face="ArialMT"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                        <DOMStaticText fontRenderingMode="standard" width="60.7" height="72.5" isSelectable="false">
+                                             <matrix>
+                                                  <Matrix a="0.999969482421875" d="1.30949401855469" tx="596.45" ty="79.45"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>Soal 1/5</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs aliasText="false" lineHeight="35.25" size="25" bitmapSize="500" face="Arial-Black"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                        <DOMStaticText fontRenderingMode="standard" width="183.8" height="87.85" isSelectable="false">
+                                             <matrix>
+                                                  <Matrix a="0.999969482421875" d="1.30949401855469" tx="174.25" ty="214.05"/>
+                                             </matrix>
+                                             <textRuns>
+                                                  <DOMTextRun>
+                                                       <characters>1. She ... to school every day</characters>
+                                                       <textAttrs>
+                                                            <DOMTextAttrs aliasText="false" lineHeight="27.95" size="25" bitmapSize="500" face="ArialMT"/>
+                                                       </textAttrs>
+                                                  </DOMTextRun>
+                                             </textRuns>
+                                        </DOMStaticText>
+                                        <DOMSymbolInstance libraryItemName="q1Grammar" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.574996948242188" d="0.432937622070312" tx="371.65" ty="114.3"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="0.1" y="0.25"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="q2Grammar" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.574996948242188" d="0.432937622070312" tx="370.95" ty="154.5"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="0.15" y="0.25"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="q3Grammar" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.574996948242188" d="0.432937622070312" tx="370.95" ty="193.8"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="0.1" y="0.25"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="q4Grammar" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.574996948242188" d="0.432937622070312" tx="369.95" ty="234.5"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="0.15" y="0.25"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                        <DOMSymbolInstance libraryItemName="submit" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.574996948242188" d="0.432937622070312" tx="368.95" ty="275.35"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="0.15" y="0.25"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
                                    </elements>
                               </DOMFrame>
                          </frames>
@@ -211,15 +456,15 @@ function bp1(e:MouseEvent):void {
                                                   </StrokeStyle>
                                              </strokes>
                                              <edges>
-                                                  <Edge fillStyle1="1" strokeStyle="1" edges="!680 481|14120 481!14120 481[14320 481 14320 681!14320 681|14320 7640!14320 7640[14320 7840 14120 7840!14120 7840|680 7840!680 7840[480 7840 480 7640!480 7640|480 681!480 681[480 481 680 481"/>
+                                                  <Edge fillStyle1="1" strokeStyle="1" edges="!680 481S6|14120 481!14120 481[14320 481 14320 681!14320 681|14320 7640!14320 7640[14320 7840 14120 7840!14120 7840|680 7840!680 7840[480 7840 480 7640!480 7640|480 681!480 681[480 481 680 481"/>
                                              </edges>
                                         </DOMShape>
-                                        <DOMBitmapInstance libraryItemName="gambar 1">
+                                        <DOMBitmapInstance selected="true" libraryItemName="gambar 1">
                                              <matrix>
                                                   <Matrix a="0.450897216796875" d="0.454681396484375" tx="-7" ty="216"/>
                                              </matrix>
                                         </DOMBitmapInstance>
-                                        <DOMStaticText width="562" height="49.55">
+                                        <DOMStaticText selected="true" width="562" height="49.55">
                                              <matrix>
                                                   <Matrix tx="157" ty="40"/>
                                              </matrix>
@@ -232,7 +477,7 @@ function bp1(e:MouseEvent):void {
                                                   </DOMTextRun>
                                              </textRuns>
                                         </DOMStaticText>
-                                        <DOMStaticText left="-9" width="98" height="13">
+                                        <DOMStaticText selected="true" left="-9" width="98" height="13">
                                              <matrix>
                                                   <Matrix tx="121" ty="277.55"/>
                                              </matrix>
@@ -245,7 +490,7 @@ function bp1(e:MouseEvent):void {
                                                   </DOMTextRun>
                                              </textRuns>
                                         </DOMStaticText>
-                                        <DOMStaticText width="608" height="116.25">
+                                        <DOMStaticText selected="true" width="608" height="116.25">
                                              <matrix>
                                                   <Matrix tx="40" ty="111.55"/>
                                              </matrix>
@@ -655,6 +900,10 @@ function bp1(e:MouseEvent):void {
      </swatchLists>
      <PrinterSettings/>
      <publishHistory>
+          <PublishItem publishSize="55556" publishTime="1765862296"/>
+          <PublishItem publishSize="48466" publishTime="1765860528"/>
+          <PublishItem publishSize="48466" publishTime="1765860500"/>
+          <PublishItem publishSize="48454" publishTime="1765860381"/>
           <PublishItem publishSize="48463" publishTime="1765859049"/>
           <PublishItem publishSize="48463" publishTime="1765858964"/>
           <PublishItem publishSize="48468" publishTime="1765858881"/>
